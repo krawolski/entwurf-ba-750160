@@ -1,0 +1,1378 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biatec AG, Konzeptentwurf Ausbaustufe Business, von Arvenna</title>
+<meta name="description" content="Unverbindlicher Website-Entwurf für die Biatec AG in Schaffhausen, Ausbaustufe Business. Sechs Seiten, zwei Sprachen, Rückrufvereinbarung und lokales SEO. Erstellt von der Webagentur Arvenna.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Biatec AG, Konzeptentwurf Ausbaustufe Business">
+<meta property="og:description" content="Unverbindlicher Website-Entwurf für die Biatec AG in Schaffhausen. Ausbaustufe Business, sechs Seiten und zwei Sprachen.">
+<meta property="og:locale" content="de_CH">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='11' fill='%23101A56'/%3E%3Cpolygon points='40,7 45,13 43,58 37,51' fill='%23FFFFFF'/%3E%3Cpolygon points='5,35 59,27 59,34 5,38' fill='%2300A6C8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<style>
+/* ============================================================
+   Biatec AG, Konzeptentwurf von Arvenna.
+   AUSBAUSTUFE BUSINESS: sechs Seiten, zwei Sprachen,
+   Ruecknahme des Onepagers zugunsten echter Unterseiten,
+   Ruecknahmeformular mit Terminwahl, lokales SEO mit
+   strukturierten Daten.
+   Die Seiten liegen in einer Datei und werden ueber den
+   Adressanker umgeschaltet, damit der Entwurf ohne Server
+   und ohne Build laeuft.
+   Fotos und Angaben stammen von biatec.ch, Stand August 2026.
+   ============================================================ */
+:root{
+  --tinte:#101A56;
+  --tinte-tief:#070C2E;
+  --tinte-hell:#2C3B90;
+  --signal:#00A6C8;
+  --signal-tief:#00768F;
+  --papier:#F3F6FB;
+  --papier-warm:#EDF1F8;
+  --weiss:#FFFFFF;
+  --grau:#55607A;
+  --grau-hell:#8992A9;
+  --linie:rgba(16,26,86,.12);
+  --schatten:0 1px 2px rgba(7,12,46,.05), 0 10px 30px rgba(7,12,46,.08);
+  --schatten-hoch:0 3px 8px rgba(7,12,46,.08), 0 24px 60px rgba(7,12,46,.16);
+  --radius:10px;
+  --max:1160px;
+  --band:0px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--weiss);color:var(--tinte-tief);
+  font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px;line-height:1.63;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;padding-top:var(--band);
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:Manrope,"Source Sans 3",sans-serif;font-weight:700;line-height:1.13;margin:0;letter-spacing:-.02em;color:var(--tinte)}
+h1{font-size:clamp(2.05rem,4.8vw,3.3rem);font-weight:800}
+h2{font-size:clamp(1.6rem,3.2vw,2.35rem)}
+h3{font-size:1.16rem}
+h4{font-size:1rem}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:3px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+section{padding:clamp(3rem,6vw,5.4rem) 0}
+.alt{background:var(--papier)}
+.dunkel{background:var(--tinte-tief);color:#CFD6EC}
+.dunkel h2,.dunkel h3{color:var(--weiss)}
+.dunkel .lead{color:#A9B2D2}
+.eyebrow{
+  font-family:Manrope,sans-serif;font-size:.75rem;letter-spacing:.16em;
+  text-transform:uppercase;font-weight:700;color:var(--signal-tief);margin:0 0 .7rem;
+}
+.dunkel .eyebrow{color:var(--signal)}
+.lead{font-size:clamp(1.02rem,1.5vw,1.15rem);color:var(--grau);max-width:64ch}
+.kopf-block{max-width:58ch;margin-bottom:2.4rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- Arvenna-Band ---------- */
+.arv-band{
+  position:fixed;inset:0 0 auto 0;z-index:150;
+  background:var(--tinte-tief);color:#D9DEEE;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+  padding:.45rem clamp(.9rem,4vw,2rem);font-size:.78rem;line-height:1.4;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.arv-band p{margin:0;flex:1 1 16rem}
+.arv-band a{color:var(--signal);text-underline-offset:3px}
+.stufen{display:flex;align-items:center;gap:.3rem;flex:none}
+.stufen span{color:var(--grau-hell);margin-right:.25rem;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase}
+.stufen a{text-decoration:none;color:#C7CEE4;padding:.16rem .55rem;border-radius:99px;border:1px solid rgba(255,255,255,.18);font-size:.75rem;font-weight:600}
+.stufen a:hover{background:rgba(255,255,255,.1)}
+.stufen a.jetzt{background:var(--signal);border-color:var(--signal);color:var(--tinte-tief)}
+.band-lang{display:inline}
+@media (max-width:620px){
+  .arv-band{font-size:.73rem;padding:.38rem .8rem;gap:.5rem}
+  .band-lang{display:none}
+}
+.band-zu{background:none;border:1px solid rgba(217,222,238,.3);color:inherit;width:24px;height:24px;border-radius:50%;cursor:pointer;font-size:.95rem;line-height:1;flex:none}
+.band-zu:hover{background:rgba(217,222,238,.14)}
+
+/* ---------- Kopf ---------- */
+.kopf{position:sticky;top:var(--band);z-index:130;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--linie)}
+.kopf-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.marke{display:flex;align-items:center;gap:.65rem;text-decoration:none;flex:none}
+.marke-name{font-family:Manrope,sans-serif;font-size:1.1rem;font-weight:800;letter-spacing:.06em;color:var(--tinte);display:block;line-height:1.1}
+.marke-sub{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--grau-hell);display:block;margin-top:1px}
+.nav{margin-left:auto;display:flex;gap:.15rem}
+.nav a{
+  text-decoration:none;color:var(--grau);font-weight:600;font-size:.92rem;
+  padding:.45rem .65rem;border-radius:6px;position:relative;
+}
+.nav a:hover{color:var(--tinte);background:var(--papier)}
+.nav a.aktiv{color:var(--tinte)}
+.nav a.aktiv::after{content:"";position:absolute;left:.65rem;right:.65rem;bottom:.12rem;height:2px;background:var(--signal);border-radius:2px}
+.kopf-aktion{display:flex;align-items:center;gap:.5rem;flex:none}
+.sprache{display:flex;border:1px solid var(--linie);border-radius:6px;overflow:hidden}
+.sprache button{
+  font-family:inherit;font-size:.78rem;font-weight:700;letter-spacing:.04em;
+  background:var(--weiss);color:var(--grau);border:0;padding:.42rem .55rem;cursor:pointer;
+}
+.sprache button[aria-pressed="true"]{background:var(--tinte);color:var(--weiss)}
+.tel-btn{display:inline-flex;align-items:center;gap:.42rem;text-decoration:none;background:var(--tinte);color:var(--weiss);font-weight:600;font-size:.88rem;padding:.48rem .8rem;border-radius:6px}
+.tel-btn:hover{background:var(--tinte-hell)}
+.tel-btn svg{width:15px;height:15px;flex:none}
+.burger{display:none;background:none;border:1px solid var(--linie);border-radius:6px;width:40px;height:38px;cursor:pointer;padding:0;flex-direction:column;gap:4px;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:2px;background:var(--tinte);border-radius:2px}
+
+/* ---------- Knöpfe ---------- */
+.btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-family:Manrope,sans-serif;font-weight:700;font-size:.95rem;padding:.72rem 1.3rem;border-radius:7px;border:1px solid transparent;cursor:pointer}
+.btn-signal{background:var(--signal);color:var(--tinte-tief)}
+.btn-signal:hover{background:#00BCE2}
+.btn-hell{background:rgba(255,255,255,.12);color:var(--weiss);border-color:rgba(255,255,255,.42)}
+.btn-hell:hover{background:rgba(255,255,255,.2)}
+.btn-tinte{background:var(--tinte);color:var(--weiss)}
+.btn-tinte:hover{background:var(--tinte-hell)}
+.btn-rand{border-color:var(--linie);color:var(--tinte);background:var(--weiss)}
+.btn-rand:hover{background:var(--papier)}
+.aktionen{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.9rem}
+
+/* ---------- Bildhülle ---------- */
+.bh{position:relative;overflow:hidden;background:var(--tinte)}
+.bh::before{content:"";position:absolute;inset:-6%;background-image:var(--lqip);background-size:cover;background-position:center;filter:blur(18px);transform:scale(1.06)}
+.bh img{position:relative;width:100%;height:100%;object-fit:cover}
+.js .bh img{opacity:0;transition:opacity .6s ease;color:transparent}
+.js .bh img.da{opacity:1}
+
+/* ---------- Seiten ---------- */
+.seite{display:none}
+.seite.jetzt{display:block}
+.brot{background:var(--papier);border-bottom:1px solid var(--linie);font-size:.85rem;color:var(--grau-hell)}
+.brot .wrap{padding:.6rem 0}
+.brot a{text-decoration:none;color:var(--grau)}
+.brot a:hover{color:var(--tinte)}
+.seitenkopf{background:linear-gradient(160deg,var(--tinte-tief) 0%,var(--tinte) 70%,#182668 100%);color:var(--weiss);padding:clamp(2.6rem,5vw,4rem) 0}
+.seitenkopf h1{color:var(--weiss);max-width:20ch}
+.seitenkopf p{color:#B4BDDA;max-width:58ch;margin-top:.9rem;font-size:clamp(1rem,1.5vw,1.14rem)}
+.seitenkopf .eyebrow{color:var(--signal)}
+
+/* ---------- Hero Startseite ---------- */
+.hero{position:relative;background:var(--tinte-tief);color:var(--weiss);isolation:isolate}
+.hero-bild{position:absolute;inset:0;z-index:-2}
+.hero-bild::after{content:"";position:absolute;inset:0;background:linear-gradient(102deg,rgba(7,12,46,.95) 0%,rgba(7,12,46,.85) 44%,rgba(16,26,86,.5) 100%)}
+.hero-inner{padding:clamp(3.6rem,9vw,6.4rem) 0 clamp(2.4rem,5vw,3.4rem);max-width:60ch}
+.hero-inner h1{color:var(--weiss)}
+.hero-inner .eyebrow{color:var(--signal)}
+.hero-lead{font-size:clamp(1.04rem,1.7vw,1.22rem);color:#C6CEE6;margin-top:1.1rem}
+.fakten{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.16);border-top:1px solid rgba(255,255,255,.16)}
+.fakten div{background:var(--tinte-tief);padding:1.05rem clamp(.9rem,2vw,1.4rem)}
+.fakten b{display:block;font-family:Manrope,sans-serif;font-size:1.3rem;font-weight:800;color:var(--weiss);line-height:1.2}
+.fakten span{display:block;font-size:.79rem;color:#98A2C2;margin-top:.1rem}
+
+/* ---------- Karten ---------- */
+.karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:1.3rem}
+.karte{background:var(--weiss);border:1px solid var(--linie);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--schatten);transition:transform .25s ease,box-shadow .25s ease}
+.karte:hover{transform:translateY(-3px);box-shadow:var(--schatten-hoch)}
+.karte .bh{aspect-ratio:16/10}
+.karte-text{padding:1.15rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.karte h3{margin-bottom:.4rem}
+.karte p{font-size:.94rem;color:var(--grau);margin:0 0 .9rem}
+.karte-mehr{margin-top:auto;font-family:Manrope,sans-serif;font-weight:700;font-size:.88rem;color:var(--signal-tief);text-decoration:none;display:inline-flex;align-items:center;gap:.35rem}
+.karte-mehr:hover{color:var(--tinte)}
+.karte-mehr svg{width:15px;height:15px}
+
+/* ---------- Zwei Spalten ---------- */
+.zwei{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.zwei .bh{aspect-ratio:4/3;border-radius:var(--radius);box-shadow:var(--schatten)}
+.hakenliste{list-style:none;margin:1.3rem 0 0;padding:0}
+.hakenliste li{display:flex;gap:.7rem;margin-bottom:.65rem;font-size:.96rem}
+.hakenliste svg{width:19px;height:19px;flex:none;margin-top:.24rem;color:var(--signal-tief)}
+.dunkel .hakenliste svg{color:var(--signal)}
+
+/* ---------- Ausklapper ---------- */
+.klapp{border-top:1px solid var(--linie)}
+.klapp-punkt{border-bottom:1px solid var(--linie)}
+.klapp-frage{
+  width:100%;background:none;border:0;font-family:Manrope,sans-serif;font-weight:700;
+  font-size:1.03rem;color:var(--tinte);text-align:left;padding:1.05rem 2.4rem 1.05rem 0;
+  cursor:pointer;position:relative;line-height:1.35;
+}
+.klapp-frage::after{content:"";position:absolute;right:.5rem;top:50%;width:9px;height:9px;border-right:2px solid var(--signal-tief);border-bottom:2px solid var(--signal-tief);transform:translateY(-70%) rotate(45deg);transition:transform .25s ease}
+.klapp-frage[aria-expanded="true"]::after{transform:translateY(-30%) rotate(225deg)}
+.klapp-text{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.klapp-punkt.offen .klapp-text{grid-template-rows:1fr}
+.klapp-text>div{overflow:hidden}
+.klapp-text p{font-size:.97rem;color:var(--grau);max-width:70ch;padding-bottom:1.1rem;margin:0}
+
+/* ---------- Referenzen ---------- */
+.ref-filter{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.6rem}
+.ref-filter button{font-family:Manrope,sans-serif;font-size:.85rem;font-weight:600;padding:.4rem .85rem;border-radius:99px;border:1px solid var(--linie);background:var(--weiss);color:var(--grau);cursor:pointer}
+.ref-filter button[aria-pressed="true"]{background:var(--tinte);color:var(--weiss);border-color:var(--tinte)}
+.ref-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:.7rem;padding:0;list-style:none;margin:0}
+.ref-raster li{background:var(--weiss);border:1px solid var(--linie);border-radius:8px;padding:.9rem 1rem}
+.ref-raster b{display:block;font-family:Manrope,sans-serif;font-size:.95rem;color:var(--tinte)}
+.ref-raster span{display:block;font-size:.83rem;color:var(--grau-hell);margin-top:.1rem}
+.ref-raster li[hidden]{display:none}
+
+/* ---------- Rückruf ---------- */
+.rueck{background:var(--weiss);border:1px solid var(--linie);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--schatten)}
+.tage{display:grid;grid-template-columns:repeat(5,1fr);gap:.45rem;margin:1rem 0 1.2rem}
+.tage button{
+  font-family:Manrope,sans-serif;background:var(--weiss);border:1px solid var(--linie);
+  border-radius:8px;padding:.6rem .3rem;cursor:pointer;text-align:center;line-height:1.25;
+}
+.tage button b{display:block;font-size:1.05rem;color:var(--tinte);font-weight:700}
+.tage button span{display:block;font-size:.72rem;color:var(--grau-hell);text-transform:uppercase;letter-spacing:.06em}
+.tage button[aria-pressed="true"]{background:var(--tinte);border-color:var(--tinte)}
+.tage button[aria-pressed="true"] b,.tage button[aria-pressed="true"] span{color:var(--weiss)}
+.slots{display:flex;flex-wrap:wrap;gap:.45rem}
+.slots button{font-family:Manrope,sans-serif;font-size:.9rem;font-weight:600;background:var(--weiss);border:1px solid var(--linie);border-radius:99px;padding:.45rem .95rem;cursor:pointer;color:var(--tinte)}
+.slots button[aria-pressed="true"]{background:var(--signal);border-color:var(--signal);color:var(--tinte-tief)}
+.rueck-hinweis{font-size:.85rem;color:var(--grau-hell);margin:1.1rem 0 0}
+
+/* ---------- Öffnungszeiten ---------- */
+.zeiten{width:100%;border-collapse:collapse;font-size:.93rem;margin-top:.8rem}
+.zeiten th,.zeiten td{text-align:left;padding:.4rem 0;border-bottom:1px solid var(--linie);font-weight:400;color:var(--grau)}
+.zeiten th{font-weight:600;color:var(--tinte)}
+.zeiten tr.heute th,.zeiten tr.heute td{color:var(--tinte);font-weight:700}
+.status{display:inline-flex;align-items:center;gap:.4rem;font-size:.88rem;font-weight:700;font-family:Manrope,sans-serif}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--grau-hell)}
+.status.auf{color:#0B7A52}
+.status.auf::before{background:#12A46E}
+.status.zu{color:#9A4A12}
+.status.zu::before{background:#C2711F}
+
+/* ---------- Formular ---------- */
+form{display:grid;gap:.9rem}
+.feld-paar{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+label{display:block;font-size:.85rem;font-weight:600;color:var(--tinte);margin-bottom:.3rem}
+input,textarea,select{width:100%;font-family:inherit;font-size:.97rem;color:var(--tinte-tief);padding:.65rem .8rem;border:1px solid var(--linie);border-radius:7px;background:var(--weiss)}
+textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--signal);box-shadow:0 0 0 3px rgba(0,166,200,.18)}
+.fehler{color:#B3122F;font-size:.82rem;margin:.25rem 0 0;display:none}
+.feld.ungueltig input,.feld.ungueltig textarea,.feld.ungueltig select{border-color:#B3122F}
+.feld.ungueltig .fehler{display:block}
+.erfolg{display:none;background:#E7F7F1;border:1px solid #9BD9C2;color:#0B5B41;border-radius:8px;padding:1.1rem 1.2rem;font-size:.95rem}
+.erfolg.da{display:block}
+.info-block{background:var(--weiss);border:1px solid var(--linie);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--schatten)}
+.info-block dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem;font-size:.95rem}
+.info-block dt{color:var(--grau-hell);font-size:.85rem}
+.info-block dd{margin:0;font-weight:600;color:var(--tinte)}
+.info-block a{text-decoration:none;color:var(--tinte)}
+.info-block a:hover{color:var(--signal-tief)}
+.karte-svg{margin-top:1.2rem;border:1px solid var(--linie);border-radius:8px;overflow:hidden;background:#E8EDF6}
+.kontakt-raster{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3rem);align-items:start}
+
+/* ---------- Ablauf ---------- */
+.ablauf{list-style:none;margin:0;padding:0;counter-reset:schritt;display:grid;gap:1.1rem}
+.ablauf li{counter-increment:schritt;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start}
+.ablauf li::before{
+  content:counter(schritt,decimal-leading-zero);
+  font-family:Manrope,sans-serif;font-weight:800;font-size:.92rem;
+  color:var(--signal);border:1px solid rgba(0,166,200,.4);border-radius:8px;
+  width:2.3rem;height:2.3rem;display:grid;place-items:center;
+}
+.ablauf h4{margin-bottom:.18rem}
+.dunkel .ablauf h4{color:var(--weiss)}
+.ablauf p{font-size:.94rem;margin:0;color:var(--grau)}
+.dunkel .ablauf p{color:#A0AAC9}
+
+/* ---------- Merkmale ---------- */
+.merkmale{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.merkmale article{background:var(--weiss);border:1px solid var(--linie);border-left:3px solid var(--signal);border-radius:8px;padding:1.15rem 1.2rem}
+.merkmale h3{font-size:1rem;margin-bottom:.3rem}
+.merkmale p{font-size:.9rem;color:var(--grau);margin:0}
+
+/* ---------- Notiz ---------- */
+.notiz-liste{list-style:none;margin:1.9rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));gap:1.2rem}
+.notiz-liste li{display:flex;gap:.75rem}
+.notiz-liste svg{width:19px;height:19px;flex:none;margin-top:.25rem;color:var(--signal)}
+.notiz-liste strong{display:block;color:var(--weiss);margin-bottom:.12rem;font-family:Manrope,sans-serif}
+.notiz-liste span span{font-size:.92rem;color:#A2ABCA}
+.klein{font-size:.85rem;color:#8891B4;max-width:72ch}
+
+/* ---------- Fuss ---------- */
+.fuss{background:var(--tinte);color:#C3CAE4;padding:2.6rem 0}
+.fuss-oben{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.fuss-marke{font-family:Manrope,sans-serif;font-weight:800;color:var(--weiss);font-size:1.05rem;letter-spacing:.05em;margin:0}
+.fuss h4{color:var(--weiss);font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;margin-bottom:.6rem}
+.fuss-nav{display:flex;flex-direction:column;gap:.3rem;font-size:.9rem}
+.fuss-nav a{text-decoration:none}
+.fuss-nav a:hover{color:var(--weiss)}
+.fuss-unten{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;font-size:.84rem;color:#98A2C4}
+.fuss-unten a{color:var(--signal)}
+
+/* ---------- Bewegung ---------- */
+.auf{opacity:0;transform:translateY(14px)}
+.js .auf.sichtbar{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
+
+@media (max-width:980px){
+  .nav a{padding:.45rem .5rem;font-size:.88rem}
+}
+@media (max-width:900px){
+  .zwei,.kontakt-raster{grid-template-columns:1fr}
+  .fakten{grid-template-columns:1fr 1fr}
+  .fuss-oben{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .burger{display:flex}
+  .kopf{position:relative}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--weiss);border-bottom:1px solid var(--linie);flex-direction:column;padding:.6rem 1.2rem 1rem;gap:0;box-shadow:var(--schatten)}
+  .nav.offen{display:flex}
+  .nav a{padding:.62rem 0;border-bottom:1px solid var(--linie);font-size:.95rem}
+  .nav a.aktiv::after{display:none}
+  .tel-btn span{display:none}
+  .tel-btn{padding:.48rem .6rem}
+  .feld-paar{grid-template-columns:1fr}
+  .stufen span{display:none}
+  .tage{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:560px){
+  .fuss-oben{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .auf{opacity:1;transform:none}
+  .js .bh img{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<div class="arv-band" id="arvBand">
+  <p>Unverbindlicher Konzeptentwurf der Webagentur <a href="https://arvenna.ch">Arvenna, arvenna.ch</a>. <span class="band-lang">Kein Auftrag, keine Veröffentlichung.</span></p>
+  <nav class="stufen" aria-label="Ausbaustufe wählen">
+    <span>Ausbaustufe</span>
+    <a href="../starter/">Starter</a>
+    <a class="jetzt" href="../business/" aria-current="page">Business</a>
+    <a href="../premium/">Premium</a>
+  </nav>
+  <button type="button" class="band-zu" id="bandZu" aria-label="Hinweis schliessen">&times;</button>
+</div>
+
+<header class="kopf" id="kopf">
+  <div class="wrap kopf-inner">
+    <a class="marke" href="#start" data-seite="start" aria-label="Biatec AG, zur Startseite">
+      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="9" fill="#101A56"/>
+        <polygon points="40,7 45,13 43,58 37,51" fill="#FFFFFF"/>
+        <polygon points="5,35 59,27 59,34 5,38" fill="#00A6C8"/>
+      </svg>
+      <span>
+        <span class="marke-name">BIATEC AG</span>
+        <span class="marke-sub">Electronic Engineering</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="#start" data-seite="start" data-en="Home">Start</a>
+      <a href="#unternehmen" data-seite="unternehmen" data-en="Company">Unternehmen</a>
+      <a href="#leistungen" data-seite="leistungen" data-en="Services">Leistungen</a>
+      <a href="#produktion" data-seite="produktion" data-en="Production">Produktion</a>
+      <a href="#referenzen" data-seite="referenzen" data-en="References">Referenzen</a>
+      <a href="#kontakt" data-seite="kontakt" data-en="Contact">Kontakt</a>
+    </nav>
+    <div class="kopf-aktion">
+      <div class="sprache" role="group" aria-label="Sprache wählen">
+        <button type="button" id="spracheDe" aria-pressed="true">DE</button>
+        <button type="button" id="spracheEn" aria-pressed="false">EN</button>
+      </div>
+      <a class="tel-btn" href="tel:+41526202460">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.4 1.8.6 2.8.8a2 2 0 0 1 1.7 2Z"/></svg>
+        <span>052 620 24 60</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="oben">
+
+<!-- ================= SEITE: START ================= -->
+<div class="seite jetzt" id="seite-start">
+  <section class="hero">
+    <div class="hero-bild bh" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABkRExYTEBkWFBYcGxkeJT4pJSIiJUw3Oi0+WlBfXllQV1ZkcJB6ZGqIbFZXfap+iJSZoaKhYXiwva+cu5CeoZr/2wBDARscHCUhJUkpKUmaZ1dnmpqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampr/wAARCAALABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwBZcr8jKQ69jwRVR2nUpsYsAe+fm9s1M7tJdylzuKttGewpY2O8Ln5c9KZmtGLDcyGMFw6k/wAOAcUU1SdoOeTyfzooKP/Z')">
+      <img src="../assets/img/biatec/pcb-makro-1200.webp"
+           srcset="../assets/img/biatec/pcb-makro-600.webp 600w,
+                   ../assets/img/biatec/pcb-makro-1200.webp 1200w"
+           sizes="100vw" width="1000" height="562" alt="" aria-hidden="true"
+           loading="eager" fetchpriority="high" decoding="async">
+    </div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow" data-en="Software &middot; Hardware &middot; Products &middot; Test systems">Software &middot; Hardware &middot; Produkte &middot; Prüfstände</p>
+      <h1 data-en="Electronics that has to hold up in the field.">Elektronik, die im Feld bestehen muss.</h1>
+      <p class="hero-lead" data-en="Biatec AG develops and manufactures controls, assemblies and test systems for industry, climate control, biomass and medical technology. From Schaffhausen, since 1997, from the circuit to the small series, all from one house.">
+        Die Biatec AG entwickelt und fertigt Steuerungen, Baugruppen und Prüfstände für Industrie,
+        Klimatechnik, Biomasse und Medizinaltechnik. Aus Schaffhausen, seit 1997, von der Schaltung
+        bis zur Kleinserie aus einem Haus.
+      </p>
+      <div class="aktionen">
+        <a class="btn btn-signal" href="#kontakt" data-seite="kontakt" data-en="Arrange a call">Rückruf vereinbaren</a>
+        <a class="btn btn-hell" href="#leistungen" data-seite="leistungen" data-en="View services">Leistungen ansehen</a>
+      </div>
+    </div>
+    <div class="fakten">
+      <div><b>1997</b><span data-en="founded in Schaffhausen">gegründet in Schaffhausen</span></div>
+      <div><b data-en="4 fields">4 Bereiche</b><span data-en="from one house">aus einem Haus</span></div>
+      <div><b data-en="3 years">3 Jahre</b><span data-en="warranty on our products">Garantie auf unsere Produkte</span></div>
+      <div><b data-en="12 references">12 Referenzen</b><span data-en="named on this site">auf dieser Seite genannt</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="kopf-block auf">
+        <p class="eyebrow" data-en="Services">Leistungen</p>
+        <h2 data-en="Four fields, one contact person">Vier Bereiche, ein Ansprechpartner</h2>
+        <p class="lead" data-en="You do not need three suppliers for one device. Circuit, enclosure, firmware and testing come together under one roof.">
+          Sie brauchen nicht drei Lieferanten für ein Gerät. Schaltung, Gehäusetechnik, Firmware
+          und Prüfung laufen bei uns im selben Haus zusammen.
+        </p>
+      </div>
+      <div class="karten auf">
+        <article class="karte">
+          <div class="bh"><img src="../assets/img/biatec/steuergeraet-600.webp" width="493" height="311" alt="Steuergerät mit Folientastatur und Kühlkörper" loading="lazy" decoding="async"></div>
+          <div class="karte-text">
+            <h3>Software</h3>
+            <p data-en="The software that optimises how your control behaves. Tailor made, not off the shelf.">Die Software, welche die Betriebseigenschaften Ihrer Steuerung optimiert. Massgeschneidert, nicht von der Stange.</p>
+            <a class="karte-mehr" href="#leistungen" data-seite="leistungen" data-en="To the services &rsaquo;">Zu den Leistungen &rsaquo;</a>
+          </div>
+        </article>
+        <article class="karte">
+          <div class="bh"><img src="../assets/img/biatec/leistungsteil-600.webp" width="493" height="311" alt="Leistungselektronik mit Elektrolytkondensatoren und Drossel" loading="lazy" decoding="async"></div>
+          <div class="karte-text">
+            <h3>Hardware</h3>
+            <p data-en="Electronic devices and components built to survive rough duty.">Elektronische Geräte und Komponenten, die den Anforderungen im rauen Einsatz gewachsen sind.</p>
+            <a class="karte-mehr" href="#leistungen" data-seite="leistungen" data-en="To the services &rsaquo;">Zu den Leistungen &rsaquo;</a>
+          </div>
+        </article>
+        <article class="karte">
+          <div class="bh"><img src="../assets/img/biatec/hutschiene-600.webp" width="493" height="311" alt="Elektronikmodul für die Hutschienenmontage" loading="lazy" decoding="async"></div>
+          <div class="karte-text">
+            <h3 data-en="Products">Produkte</h3>
+            <p data-en="Own and customer specific assemblies for six fields of application.">Eigene und kundenspezifische Baugruppen für sechs Anwendungsfelder.</p>
+            <a class="karte-mehr" href="#leistungen" data-seite="leistungen" data-en="To the services &rsaquo;">Zu den Leistungen &rsaquo;</a>
+          </div>
+        </article>
+        <article class="karte">
+          <div class="bh"><img src="../assets/img/biatec/touchpanel-600.webp" width="493" height="311" alt="Bedienpanel mit angeschlossener Elektronikbaugruppe" loading="lazy" decoding="async"></div>
+          <div class="karte-text">
+            <h3 data-en="Test systems">Prüfstände</h3>
+            <p data-en="Test systems for functional testing, including test software and evaluation.">Testsysteme für Funktionsprüfungen, inklusive Prüfsoftware und Auswertung.</p>
+            <a class="karte-mehr" href="#leistungen" data-seite="leistungen" data-en="To the services &rsaquo;">Zu den Leistungen &rsaquo;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap zwei auf">
+      <div>
+        <p class="eyebrow" data-en="Production">Produktion</p>
+        <h2 data-en="Small and medium series from Schaffhausen">Klein- und Mittelserien aus Schaffhausen</h2>
+        <p class="lead" data-en="Whoever stops getting better has stopped being good. That is the principle we manufacture by: optimised processes, short throughput times, Swiss precision work.">
+          Wer aufhört, besser zu werden, hat aufgehört, gut zu sein. Nach diesem Leitspruch fertigen wir:
+          optimierte Prozesse, kurze Durchlaufzeiten, Schweizer Präzisionsarbeit.
+        </p>
+        <ul class="hakenliste">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Electromechanical assemblies, wiring and cable assembly to your specification">Elektromechanische Baugruppen, Verdrahtung und Kabelkonfektion nach Ihren Vorgaben</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Repair service for boards, pads and conductor tracks, rework of wrong placements">Reparaturdienst für Baugruppen, Pads und Leiterbahnen, Nacharbeit von Falschbestücken</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Rebuild of your product, even with hard to source components">Nachbau Ihres Produkts, auch bei schwer beschaffbaren Bauteilen</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Three years of warranty from the date of delivery">Drei Jahre Garantie ab Auslieferung</span></li>
+        </ul>
+        <div class="aktionen">
+          <a class="btn btn-tinte" href="#produktion" data-seite="produktion" data-en="Production in detail">Produktion im Detail</a>
+        </div>
+      </div>
+      <div class="bh" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2NjIpLCBxdWFsaXR5ID0gOTAK/9sAQwAZERMWExAZFhQWHBsZHiU+KSUiIiVMNzotPlpQX15ZUFdWZHCQemRqiGxWV32qfoiUmaGioWF4sL2vnLuQnqGa/9sAQwEbHBwlISVJKSlJmmdXZ5qampqampqampqampqampqampqampqampqampqampqampqampqampqampqampqa/8AAEQgADwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Ay7fZIod/mZv4pDkVK4UN+6ZmlXncOAKht4CybBznnr0pCX2+XnAHX3oId7llNYZAVkSGVgcbnQkn8qKzm2E/LGD7k4oplH//2Q==')">
+        <img src="../assets/img/biatec/serie-1200.webp"
+             srcset="../assets/img/biatec/serie-600.webp 600w,
+                     ../assets/img/biatec/serie-1200.webp 1200w"
+             sizes="(max-width:900px) 92vw, 46vw" width="1024" height="768"
+             alt="Transportwanne mit einer Serie fertig bestückter Elektronikmodule" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="dunkel">
+    <div class="wrap auf" style="display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem">
+      <div class="kopf-block" style="margin-bottom:0">
+        <p class="eyebrow" data-en="How a project runs">So läuft ein Projekt</p>
+        <h2 data-en="Six phases, no surprises">Sechs Phasen, keine Überraschungen</h2>
+        <p class="lead" data-en="We have realised our hardware developments with this phase concept for years. You know at every point where the project stands.">
+          Nach diesem Phasenkonzept haben wir unsere Hardware-Entwicklungen seit Jahren realisiert.
+          Sie wissen zu jedem Zeitpunkt, wo das Projekt steht.
+        </p>
+      </div>
+      <ol class="ablauf" style="grid-template-columns:1fr">
+        <li><div><h4 data-en="Planning phase">Planungsphase</h4><p data-en="Clear goals with their side conditions. Global goals are broken down, weighted and prioritised.">Eindeutige Ziele unter Angabe der Nebenbedingungen. Globalziele werden aufgebrochen, bewertet und gewichtet.</p></div></li>
+        <li><div><h4 data-en="Definition phase">Definitionsphase</h4><p data-en="The product requirements are written down so that they can later be measured against the finished product.">Die Produktanforderungen werden so festgehalten, dass sie später am fertigen Produkt messbar sind.</p></div></li>
+        <li><div><h4 data-en="Design phase">Entwurfsphase</h4><p data-en="Circuit design, layout and enclosure concept. Decisions are documented, not just made.">Schaltungsentwurf, Layout und Gehäusekonzept. Entscheidungen werden dokumentiert, nicht nur getroffen.</p></div></li>
+        <li><div><h4 data-en="Implementation phase">Implementierungsphase</h4><p data-en="Build, firmware, first units. Testability is part of the design, not an afterthought.">Aufbau, Firmware, erste Muster. Testbarkeit gehört zum Entwurf, nicht in den Nachgang.</p></div></li>
+        <li><div><h4 data-en="Acceptance and introduction">Abnahme und Einführung</h4><p data-en="Acceptance against the defined requirements, training and support during the changeover.">Abnahme gegen die definierten Anforderungen, Schulung und Unterstützung bei der Umstellung.</p></div></li>
+        <li><div><h4 data-en="Maintenance and care">Wartung und Pflege</h4><p data-en="Fault clearing, new versions and release levels. Planned from the start, which is what keeps costs predictable.">Fehlerbehebung, neue Versionen und Release-Stände. Von Anfang an eingeplant, das hält die Kosten planbar.</p></div></li>
+      </ol>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SEITE: UNTERNEHMEN ================= -->
+<div class="seite" id="seite-unternehmen">
+  <nav class="brot" aria-label="Sie sind hier"><div class="wrap"><a href="#start" data-seite="start" data-en="Home">Start</a> <span aria-hidden="true">&rsaquo;</span> <span data-en="Company">Unternehmen</span></div></nav>
+  <section class="seitenkopf">
+    <div class="wrap">
+      <p class="eyebrow" data-en="Company">Unternehmen</p>
+      <h1 data-en="Customer proximity and flat hierarchies">Kundennähe und flache Hierarchien</h1>
+      <p data-en="Clear structures create orientation, externally as well as internally. Decisions are taken at the level where they belong.">
+        Klare Strukturen schaffen Orientierung, extern wie intern. Entscheidungen werden auf den Ebenen
+        getroffen, wo sie ihrem Wesen nach hingehören.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap zwei auf">
+      <div>
+        <p class="eyebrow" data-en="From a vision to an SME">Von der Vision zum KMU</p>
+        <h2 data-en="Rooted in the joy of developing">Wurzeln in der Freude am Entwickeln</h2>
+        <p class="lead" data-en="Biatec grew out of the joy of developing. From there, with a vision and a lot of commitment, it became an SME. Our concept is the optimal link between price and quality: quality, price, customer orientation and clear organisational structures.">
+          Biatecs Wurzeln liegen in der Freude am Entwickeln. Daraus hat sich Biatec mit einer Vision
+          und viel Engagement zu einem KMU entwickelt. Zum Erfolgskonzept gehört die optimale
+          Verbindung von Preis und Qualität. Wir konzentrieren uns bei allem, was wir tun, auf das
+          Wesentliche: Qualität, Preis, Kundenorientierung und klare Organisationsstrukturen.
+        </p>
+        <div class="info-block" style="margin-top:1.6rem;box-shadow:none">
+          <dl>
+            <dt data-en="Founded">Gründungsjahr</dt><dd>August 1997</dd>
+            <dt data-en="Legal form">Gesellschaftsform</dt><dd>AG</dd>
+            <dt data-en="Managing director">Geschäftsführer</dt><dd>Joannis Joannidis</dd>
+            <dt data-en="Location">Standort</dt><dd>Sonnenburggutstrasse 9, 8200 Schaffhausen</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="bh" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABkRExYTEBkWFBYcGxkeJT4pJSIiJUw3Oi0+WlBfXllQV1ZkcJB6ZGqIbFZXfap+iJSZoaKhYXiwva+cu5CeoZr/2wBDARscHCUhJUkpKUmaZ1dnmpqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampr/wAARCAALABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCK2jPliRrp1z8xRccH8T1qwPIkIMhaYsy53ygDI9hUoRXOWRSfUgU2aGN+q9OmOKQGVK83muIQNoOPxoqzJGqnAyBj1NFQwsf/2Q==')">
+        <img src="../assets/img/biatec/standort-1200.webp"
+             srcset="../assets/img/biatec/standort-600.webp 600w,
+                     ../assets/img/biatec/standort-1200.webp 1200w"
+             sizes="(max-width:900px) 92vw, 46vw" width="1024" height="576"
+             alt="Betriebsgebäude der Biatec AG an der Sonnenburggutstrasse in Schaffhausen" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="kopf-block auf">
+        <p class="eyebrow" data-en="Philosophy">Philosophie</p>
+        <h2 data-en="Few principles, applied consistently">Wenige Grundsätze, konsequent angewandt</h2>
+        <p class="lead" data-en="Our success rests on a few decisive principles. We have made them our company philosophy.">
+          Unser Erfolg beruht auf wenigen, aber entscheidenden Grundsätzen. Diese haben wir uns zur
+          Unternehmensphilosophie gemacht und wenden sie konsequent an.
+        </p>
+      </div>
+      <div class="klapp auf" id="klapp">
+        <div class="klapp-punkt">
+          <h3><button class="klapp-frage" type="button" aria-expanded="false" aria-controls="k1" data-en="Functional fidelity">Funktionstreue</button></h3>
+          <div class="klapp-text" id="k1"><div><p data-en="For us this is the agreement between the defined product requirements and the finished product. Our goal is to offer only products with the greatest possible benefit and to leave out the inessential. That saves cost, and it shows in lastingly reasonable prices.">
+            Ist für uns die Übereinstimmung der definierten Produktanforderungen mit dem fertiggestellten
+            Produkt. Unser Ziel ist es, den Kunden nur Produkte mit einem grösstmöglichen Nutzen
+            anzubieten und das Unwesentliche wegzulassen. Das spart Kosten und spiegelt sich in
+            dauerhaft günstigen Preisen wider.
+          </p></div></div>
+        </div>
+        <div class="klapp-punkt">
+          <h3><button class="klapp-frage" type="button" aria-expanded="false" aria-controls="k2" data-en="Schedule fidelity">Termintreue</button></h3>
+          <div class="klapp-text" id="k2"><div><p data-en="For us this is keeping the completion dates fixed in the project plan and promised to the customer. We are aware that product requirements can change during development.">
+            Ist für uns die Einhaltung der im Projektplan festgelegten und dem Kunden zugesagten
+            Fertigstellungstermine. Denn uns ist bewusst, dass sich während der Entwicklung die
+            Produktanforderungen ändern können.
+          </p></div></div>
+        </div>
+        <div class="klapp-punkt">
+          <h3><button class="klapp-frage" type="button" aria-expanded="false" aria-controls="k3" data-en="Cost fidelity">Kostentreue</button></h3>
+          <div class="klapp-text" id="k3"><div><p data-en="For us this is keeping to the planned personnel and material expenditure for creating and maintaining the product. Finished products have to be introduced, with training and changeover support, and then maintained.">
+            Ist für uns die Einhaltung des in der Wirtschaftlichkeitsrechnung geplanten Personal- und
+            Sachaufwandes für die Erstellung und Pflege. Denn fertiggestellte Produkte müssen eingeführt
+            werden, mit Schulung und Umstellungsunterstützung, und danach gepflegt werden, mit
+            Fehlerbehebung und neuen Versionen.
+          </p></div></div>
+        </div>
+        <div class="klapp-punkt">
+          <h3><button class="klapp-frage" type="button" aria-expanded="false" aria-controls="k4" data-en="Panta rhei, everything flows">Panta rhei, alles fliesst</button></h3>
+          <div class="klapp-text" id="k4"><div><p data-en="For us this is the readiness of our staff to change and to take on responsibility. Everyone makes a concrete contribution to reaching the goals in our value chain.">
+            Ist für uns die Bereitschaft unserer Mitarbeiter zur Veränderung und Übernahme von
+            Verantwortung. So trägt jeder seinen konkreten Beitrag zum Erreichen der Ziele in unserem
+            Wertschöpfungsprozess.
+          </p></div></div>
+        </div>
+        <div class="klapp-punkt">
+          <h3><button class="klapp-frage" type="button" aria-expanded="false" aria-controls="k5" data-en="Consequence">Konsequenz</button></h3>
+          <div class="klapp-text" id="k5"><div><p data-en="The coherent concept with clear structures makes Biatec AG a reliable and fair partner, for customers as well as for suppliers.">
+            Das schlüssige Konzept mit klaren Strukturen macht die Biatec AG zu einem verlässlichen und
+            fairen Partner, sowohl für Kunden als auch für Lieferanten.
+          </p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SEITE: LEISTUNGEN ================= -->
+<div class="seite" id="seite-leistungen">
+  <nav class="brot" aria-label="Sie sind hier"><div class="wrap"><a href="#start" data-seite="start" data-en="Home">Start</a> <span aria-hidden="true">&rsaquo;</span> <span data-en="Services">Leistungen</span></div></nav>
+  <section class="seitenkopf">
+    <div class="wrap">
+      <p class="eyebrow" data-en="Services">Leistungen</p>
+      <h1 data-en="From the circuit to the tested device">Von der Schaltung bis zum geprüften Gerät</h1>
+      <p data-en="Software, hardware, products and test systems. Four fields that we deliberately keep together, because the interfaces between them are where projects usually fail.">
+        Software, Hardware, Produkte und Prüfstände. Vier Bereiche, die wir bewusst zusammenhalten,
+        weil Projekte in der Regel an den Schnittstellen dazwischen scheitern.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="zwei auf" style="margin-bottom:clamp(2.6rem,5vw,4rem)">
+        <div>
+          <p class="eyebrow">Software</p>
+          <h2 data-en="Software quality is measurable">Softwarequalität ist messbar</h2>
+          <p class="lead" data-en="Your products want more than just to function. We measure our software against criteria that we name openly, before the first line is written.">
+            Ihre Produkte wollen mehr als nur funktionieren. Wir messen unsere Software an Kriterien,
+            die wir offen benennen, bevor die erste Zeile geschrieben ist.
+          </p>
+          <ul class="hakenliste">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Usability, maintainability, reliability">Brauchbarkeit, Wartbarkeit, Zuverlässigkeit</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Ease of use and comprehensibility for outsiders">Benutzerfreundlichkeit und Verständlichkeit für Aussenstehende</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Fault tolerance, adaptability and testability">Fehlertoleranz, Assimilationsfähigkeit und Testbarkeit</span></li>
+          </ul>
+        </div>
+        <div class="bh"><img src="../assets/img/biatec/touchpanel-600.webp" width="493" height="311" alt="Bedienpanel mit angeschlossener Elektronikbaugruppe" loading="lazy" decoding="async"></div>
+      </div>
+
+      <div class="zwei auf" style="margin-bottom:clamp(2.6rem,5vw,4rem)">
+        <div class="bh"><img src="../assets/img/biatec/leistungsteil-600.webp" width="493" height="311" alt="Leistungselektronik mit Elektrolytkondensatoren und Drossel" loading="lazy" decoding="async"></div>
+        <div>
+          <p class="eyebrow">Hardware</p>
+          <h2 data-en="Six phases from goal to care">Sechs Phasen vom Ziel bis zur Pflege</h2>
+          <p class="lead" data-en="You develop and produce functions. We build the electronic devices and components that stand up to high demands in unforgiving duty.">
+            Sie entwickeln und produzieren Funktionen. Wir fertigen die elektronischen Geräte und
+            Komponenten, die den hohen Anforderungen im schonungslosen Einsatz gewachsen sind.
+          </p>
+          <p style="font-size:.95rem;color:var(--grau)" data-en="Planning, definition, design, implementation, acceptance and introduction, maintenance and care. At the start of a development, unambiguous goals with their side conditions have to be set, which is why we begin with a careful goal analysis.">
+            Planungsphase, Definitionsphase, Entwurfsphase, Implementierungsphase, Abnahme- und
+            Einführungsphase, Wartungs- und Pflegephase. Am Anfang einer Entwicklung müssen eindeutige
+            Ziele unter Angabe von Nebenbedingungen gesetzt werden, deshalb beginnen wir mit einer
+            sorgfältigen Zielanalyse.
+          </p>
+        </div>
+      </div>
+
+      <div class="kopf-block auf">
+        <p class="eyebrow" data-en="Products">Produkte</p>
+        <h2 data-en="Six fields of application">Sechs Anwendungsfelder</h2>
+        <p class="lead" data-en="A dynamic time calls for flexible solutions. Our solid values are the fitting answer to individual concepts and shifting requirements.">
+          Eine dynamische Zeit erfordert flexible Lösungen. Die soliden Werte von Biatec sind die
+          passende Antwort auf individuelle Konzepte und sich wandelnde Anforderungen.
+        </p>
+      </div>
+      <div class="merkmale auf">
+        <article><h3>Biomasse</h3><p data-en="Controls for biomass plants.">Steuerungen für Anlagen im Bereich Biomasse.</p></article>
+        <article><h3 data-en="Horticulture and climate control">Gartenbau und Klimatechnik</h3><p data-en="Regulation and monitoring for greenhouses and climate systems.">Regelung und Überwachung für Gewächshäuser und Klimaanlagen.</p></article>
+        <article><h3>PT100</h3><p data-en="Measuring technology for resistance thermometers.">Messtechnik rund um Widerstandsthermometer.</p></article>
+        <article><h3 data-en="Customer specific products">Kundenspezifische Produkte</h3><p data-en="Assemblies built to your specification, from prototype to series.">Baugruppen nach Ihren Vorgaben, vom Muster bis zur Serie.</p></article>
+        <article><h3 data-en="Medical technology">Medizinaltechnik</h3><p data-en="Electronics for applications with raised requirements.">Elektronik für Anwendungen mit erhöhten Anforderungen.</p></article>
+        <article><h3 data-en="Industry">Industrie</h3><p data-en="Control and monitoring electronics for machines and plants.">Steuer- und Überwachungselektronik für Maschinen und Anlagen.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dunkel">
+    <div class="wrap">
+      <div class="kopf-block auf">
+        <p class="eyebrow" data-en="Test systems">Prüfstände</p>
+        <h2 data-en="Your cost optimal test solution">Ihre kostenoptimale Testlösung</h2>
+        <p class="lead" data-en="With the long experience of our staff and the know how built from it, we are able to realise your cost optimal test solution for functional testing within a short time. Comprehensive support with on site service and user training makes us the ideal partner for your test equipment.">
+          Mit der langjährigen Erfahrung unserer Mitarbeiter und dem damit aufgebauten Know-how sind
+          wir in der Lage, innerhalb kurzer Zeit Ihre kostenoptimale Testlösung für Funktionsprüfungen
+          zu realisieren. Ein umfassender Support mit Vor-Ort-Service und Anwendertraining macht uns
+          zum idealen Partner für Ihr Test Equipment.
+        </p>
+      </div>
+      <ul class="hakenliste auf" style="columns:2;column-gap:2.4rem">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Working out test concepts">Erarbeitung von Prüfkonzepten</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Development and build of customer specific test electronics">Entwicklung und Bau kundenspezifischer Test- und Prüfelektronik</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Writing the test software">Erstellen der Prüfsoftware</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Logging and graphical evaluation of test results">Protokollierung und grafische Auswertung von Prüfresultaten</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Integration and automation of test sequences in existing processes">Integration und Automation von Testabläufen in bestehende Prozesse</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Torque test stands and material test stands">Drehmomentprüfstand und Materialprüfstand</span></li>
+      </ul>
+      <p class="klein" style="margin-top:1.6rem" data-en="The decisive goal of our test electronics is the reliability, accuracy and working speed of the individual components and how they play together.">
+        Massgebliches Ziel unserer Prüfelektronik ist die Zuverlässigkeit, Genauigkeit und
+        Arbeitsgeschwindigkeit ihrer einzelnen Komponenten und deren Zusammenspiel.
+      </p>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SEITE: PRODUKTION ================= -->
+<div class="seite" id="seite-produktion">
+  <nav class="brot" aria-label="Sie sind hier"><div class="wrap"><a href="#start" data-seite="start" data-en="Home">Start</a> <span aria-hidden="true">&rsaquo;</span> <span data-en="Production">Produktion</span></div></nav>
+  <section class="seitenkopf">
+    <div class="wrap">
+      <p class="eyebrow" data-en="Production">Produktion</p>
+      <h1 data-en="Swiss production at the highest level">Schweizer Produktion auf hohem Niveau</h1>
+      <p data-en="Good materials and craftsmanship are the recipe for our products. We make sure our production stays sustainable and burdens the environment as little as possible.">
+        Gute Materialien und Handwerkskunst sind das Rezept für die Herstellung unserer Produkte.
+        Dabei achten wir darauf, dass unsere Produktionswirtschaft nachhaltig ist und die Umwelt so
+        wenig wie möglich belastet.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap zwei auf">
+      <div class="bh" style="--lqip:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABkRExYTEBkWFBYcGxkeJT4pJSIiJUw3Oi0+WlBfXllQV1ZkcJB6ZGqIbFZXfap+iJSZoaKhYXiwva+cu5CeoZr/2wBDARscHCUhJUkpKUmaZ1dnmpqampqampqampqampqampqampqampqampqampqampqampqampqampqampqampr/wAARCAAPABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCW61ZbeM7YpN5GBkYqyl+jsdoyGGRg5/OuaSGa6T5SMA8dgKlSzaJvnnZWGRiP/GiwjqEvdyAlmQ45UqeKKxhdPtA3udoxy5z+lFAH/9k=')">
+        <img src="../assets/img/biatec/werkstatt-1200.webp"
+             srcset="../assets/img/biatec/werkstatt-600.webp 600w,
+                     ../assets/img/biatec/werkstatt-1200.webp 1200w"
+             sizes="(max-width:900px) 92vw, 46vw" width="1024" height="768"
+             alt="Arbeitsplatz in der Werkstatt der Biatec AG mit Mikroskop und Messgeräten" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <p class="eyebrow" data-en="Small and medium series">Klein- und Mittelserien</p>
+        <h2 data-en="Optimised processes, short throughput times">Optimierte Prozesse, kurze Durchlaufzeiten</h2>
+        <p class="lead" data-en="We are specialised in producing small and medium series. Piece work and unusual soldering requirements included.">
+          Wir sind auf die Produktion von Klein- und Mittelserien spezialisiert. Stücklohnarbeit und
+          aussergewöhnliche Lötanforderungen eingeschlossen.
+        </p>
+        <ul class="hakenliste">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Sourcing, mounting and wiring of electromechanical components">Beschaffen, Verbauen und Verdrahten elektromechanischer Komponenten</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Cable assembly to your specification">Konfektionieren von Kabeln nach Ihren Vorgaben</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-en="Solid material knowledge from years of experience">Solide Materialkenntnisse aufgrund jahrelanger Erfahrung</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="kopf-block auf">
+        <p class="eyebrow" data-en="Repair and rebuild">Reparatur und Nachbau</p>
+        <h2 data-en="Our repair service saves you real money">Unser Reparaturdienst spart Ihnen bares Geld</h2>
+      </div>
+      <div class="merkmale auf">
+        <article><h3 data-en="Board repair">Baugruppenreparatur</h3><p data-en="Repair of parts thrown off the placement line, alignment of connector pins, pad and conductor track repairs.">Reparatur abgeworfener Bauteile aus der Bestückungslinie, Ausrichtung von Anschlussbeinchen, Pad- und Leiterbahnen-Reparaturen.</p></article>
+        <article><h3 data-en="Rework">Nacharbeit</h3><p data-en="Implementation of development changes and rework of wrong placements, without scrapping the assembly.">Umsetzung von Entwicklungsänderungen und Nacharbeit von Falschbestücken, ohne die Baugruppe zu verschrotten.</p></article>
+        <article><h3 data-en="Rebuild of your top product">Nachbau Ihres Topprodukts</h3><p data-en="Manufacture of old boards to your specification, purchase of hard to source components, rebuild in small series, test and repair until everything fits.">Herstellung alter Leiterplatten nach Ihren Vorgaben, Einkauf schwer zu beschaffender Bauteile, Nachbau auch in Kleinserien, Test und Reparatur bis alles sitzt.</p></article>
+        <article><h3 data-en="Sourcing">Beschaffung</h3><p data-en="Our purchasing has good relations with domestic and international distributors, which lets us source the components you need quickly and at low cost.">Unser Einkauf verfügt über gute Beziehungen mit einheimischen und internationalen Distributoren. So beschaffen wir die gewünschten Komponenten schnell und kostengünstig.</p></article>
+      </div>
+
+      <div class="zwei auf" style="margin-top:clamp(2.6rem,5vw,4rem)">
+        <div>
+          <p class="eyebrow" data-en="Responsibility">Verantwortung</p>
+          <h2 data-en="No conflict minerals">Keine Konfliktmineralien</h2>
+          <p class="lead" data-en="Together with the Leggett &amp; Platt Global Service we clarify, when sourcing components, whether their raw materials such as tin or gold are conflict minerals, meaning mined in countries under conditions of violent conflict. That is our contribution to legally compliant products.">
+            Zusammen mit dem Leggett &amp; Platt Global Service klären wir bei der Beschaffung von
+            Bauteilen ab, ob deren Rohstoffe wie Zinn oder Gold Konfliktmineralien sind, also unter
+            Bedingungen gewaltsamer Konflikte abgebaut werden. So leisten wir unseren Beitrag für die
+            nachhaltige Entwicklung rechtskonformer Produkte.
+          </p>
+        </div>
+        <div>
+          <div class="info-block">
+            <h3 style="margin-bottom:.6rem" data-en="Warranty">Garantie</h3>
+            <p style="margin:0;font-size:.96rem;color:var(--grau)" data-en="The products of Biatec AG carry a warranty period of three years from the date of delivery against defects in material and workmanship.">
+              Die Produkte der Biatec AG unterliegen ab dem Zeitpunkt der Auslieferung einem
+              Garantiezeitraum von drei Jahren gegenüber Material- und Verarbeitungsfehlern.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SEITE: REFERENZEN ================= -->
+<div class="seite" id="seite-referenzen">
+  <nav class="brot" aria-label="Sie sind hier"><div class="wrap"><a href="#start" data-seite="start" data-en="Home">Start</a> <span aria-hidden="true">&rsaquo;</span> <span data-en="References">Referenzen</span></div></nav>
+  <section class="seitenkopf">
+    <div class="wrap">
+      <p class="eyebrow" data-en="References">Referenzen</p>
+      <h1 data-en="Companies that work with us">Firmen, die mit uns arbeiten</h1>
+      <p data-en="An excerpt. Details of individual projects are best discussed in a conversation, because most of them are subject to confidentiality.">
+        Ein Auszug. Details zu einzelnen Projekten besprechen wir im Gespräch, weil die meisten davon
+        der Vertraulichkeit unterliegen.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="ref-filter auf" role="group" aria-label="Referenzen nach Region filtern">
+        <button type="button" data-region="alle" aria-pressed="true" data-en="All">Alle</button>
+        <button type="button" data-region="sh" aria-pressed="false" data-en="Schaffhausen region">Region Schaffhausen</button>
+        <button type="button" data-region="zh" aria-pressed="false" data-en="Zurich and eastern Switzerland">Zürich und Ostschweiz</button>
+        <button type="button" data-region="ch" aria-pressed="false" data-en="Rest of Switzerland">Übrige Schweiz</button>
+      </div>
+      <ul class="ref-raster auf" id="refRaster">
+        <li data-region="sh"><b>ABB Schweiz AG</b><span>8200 Schaffhausen</span></li>
+        <li data-region="sh"><b>Walter &amp; Bai AG</b><span>8224 Löhningen</span></li>
+        <li data-region="sh"><b>SMED AG</b><span>8212 Neuhausen am Rheinfall</span></li>
+        <li data-region="sh"><b>Mayr Kupplungen AG</b><span>8212 Neuhausen am Rheinfall</span></li>
+        <li data-region="zh"><b>Isliker Magnete AG</b><span>8450 Andelfingen</span></li>
+        <li data-region="zh"><b>Ray AG</b><span>8606 Nänikon</span></li>
+        <li data-region="zh"><b>GVZ Rossat AG</b><span>8112 Otelfingen</span></li>
+        <li data-region="zh"><b>Indosa Maschinenbau AG</b><span>9434 Au SG</span></li>
+        <li data-region="zh"><b>Spühl GmbH</b><span>9300 Wittenbach</span></li>
+        <li data-region="zh"><b>Langhans Innotec GmbH</b><span>8594 Güttingen</span></li>
+        <li data-region="ch"><b>Iseli Umwelt &amp; Heiztechnik</b><span>6242 Wauwil</span></li>
+        <li data-region="ch"><b>Panasonic Electric Works Schweiz AG</b><span>6343 Rotkreuz</span></li>
+      </ul>
+      <p class="klein" style="color:var(--grau-hell);margin-top:1.6rem" data-en="Company names and locations are taken from biatec.ch. Before publication it is worth asking each company whether it agrees to being named.">
+        Firmennamen und Orte stammen von biatec.ch. Vor einer Veröffentlichung lohnt sich bei jeder
+        Firma die Frage, ob sie mit der Nennung einverstanden ist.
+      </p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="kopf-block auf">
+        <p class="eyebrow" data-en="Support">Support</p>
+        <h2 data-en="Four ways to reach us">Vier Wege zu uns</h2>
+        <p class="lead" data-en="We guarantee response and intervention times, because your products working matters to us.">
+          Wir gewähren einen kostenlosen Telefonsupport für Fragen zum Gebrauch unserer Produkte und
+          Dienstleistungen. Wir garantieren Reaktions- und Interventionszeiten, denn uns ist das
+          Funktionieren Ihrer Produkte wichtig.
+        </p>
+      </div>
+      <div class="merkmale auf">
+        <article><h3 data-en="Telephone">Telefon</h3><p data-en="Call us during opening hours. Outside them you can leave a message on the answering machine.">Rufen Sie uns während der Öffnungszeiten an. Ausserhalb sprechen Sie uns aufs Band.</p></article>
+        <article><h3 data-en="Form or e-mail">Formular oder E-Mail</h3><p data-en="For less time critical matters, use the contact form on this site or send us an e-mail.">Bei weniger zeitkritischen Angelegenheiten nutzen Sie das Kontaktformular oder eine E-Mail.</p></article>
+        <article><h3 data-en="Our workshop">Unsere Werkstatt</h3><p data-en="Come to our location without an appointment. We look after your device and contact you when it is ready for collection.">Kommen Sie ohne Voranmeldung zu uns. Wir kümmern uns um Ihr Gerät und melden uns, wenn es abholbereit ist.</p></article>
+        <article><h3 data-en="On site with you">Vor Ort bei Ihnen</h3><p data-en="When your infrastructure is too large, the device cannot be removed, or the way is too far, we come to you.">Wenn Ihre Infrastruktur zu gross ist, das Gerät nicht ausgebaut werden kann oder der Weg zu weit ist, kommen wir zu Ihnen.</p></article>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SEITE: KONTAKT ================= -->
+<div class="seite" id="seite-kontakt">
+  <nav class="brot" aria-label="Sie sind hier"><div class="wrap"><a href="#start" data-seite="start" data-en="Home">Start</a> <span aria-hidden="true">&rsaquo;</span> <span data-en="Contact">Kontakt</span></div></nav>
+  <section class="seitenkopf">
+    <div class="wrap">
+      <p class="eyebrow" data-en="Contact">Kontakt</p>
+      <h1 data-en="Talk to us about your project">Sprechen Sie mit uns über Ihr Projekt</h1>
+      <p data-en="Choose a slot for a call back, or write to us. Either way you reach a person who will also accompany the project afterwards.">
+        Wählen Sie ein Zeitfenster für einen Rückruf oder schreiben Sie uns. In beiden Fällen erreichen
+        Sie eine Person, die das Projekt danach auch begleitet.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap kontakt-raster">
+      <div class="auf">
+        <div class="erfolg" id="erfolg" role="status">
+          <strong data-en="Thank you, your enquiry has arrived.">Danke, Ihre Anfrage ist angekommen.</strong><br>
+          <span id="erfolgTermin"></span><br>
+          <span data-en="Note: this is a draft, nothing is sent and nothing is stored." style="font-size:.88rem">Hinweis: Dies ist ein Entwurf, es wird nichts versendet und nichts gespeichert.</span>
+        </div>
+
+        <div class="rueck" id="rueckBlock">
+          <h3 data-en="Arrange a call back">Rückruf vereinbaren</h3>
+          <p style="font-size:.93rem;color:var(--grau);margin:.4rem 0 0" data-en="Pick a day and a time window. We call you back inside that window.">
+            Wählen Sie einen Tag und ein Zeitfenster. Wir rufen Sie in diesem Fenster zurück.
+          </p>
+          <div class="tage" id="tage" role="group" aria-label="Tag wählen"></div>
+          <div class="slots" id="slots" role="group" aria-label="Zeitfenster wählen">
+            <button type="button" data-slot="08:00 bis 10:00" aria-pressed="false">08.00 bis 10.00</button>
+            <button type="button" data-slot="10:00 bis 12:00" aria-pressed="false">10.00 bis 12.00</button>
+            <button type="button" data-slot="13:30 bis 15:00" aria-pressed="false">13.30 bis 15.00</button>
+            <button type="button" data-slot="15:00 bis 17:00" aria-pressed="false">15.00 bis 17.00</button>
+          </div>
+          <p class="rueck-hinweis" id="rueckWahl" data-en="No slot chosen yet. The call back is optional, you can also just write.">Noch kein Fenster gewählt. Der Rückruf ist freiwillig, Sie können auch einfach schreiben.</p>
+        </div>
+
+        <form id="formular" novalidate style="margin-top:1.4rem">
+          <div class="feld-paar">
+            <div class="feld">
+              <label for="f-name" data-en="Name">Name</label>
+              <input type="text" id="f-name" name="name" autocomplete="name" required>
+              <p class="fehler" data-en="Please enter your name.">Bitte tragen Sie Ihren Namen ein.</p>
+            </div>
+            <div class="feld">
+              <label for="f-firma" data-en="Company">Firma</label>
+              <input type="text" id="f-firma" name="firma" autocomplete="organization">
+            </div>
+          </div>
+          <div class="feld-paar">
+            <div class="feld">
+              <label for="f-mail" data-en="E-mail">E-Mail</label>
+              <input type="email" id="f-mail" name="mail" autocomplete="email" required>
+              <p class="fehler" data-en="Please enter a valid e-mail address.">Bitte tragen Sie eine gültige E-Mail-Adresse ein.</p>
+            </div>
+            <div class="feld">
+              <label for="f-tel" data-en="Telephone">Telefon</label>
+              <input type="tel" id="f-tel" name="telefon" autocomplete="tel">
+            </div>
+          </div>
+          <div class="feld">
+            <label for="f-bereich" data-en="Subject area">Bereich</label>
+            <select id="f-bereich" name="bereich">
+              <option data-en="Software">Software</option>
+              <option data-en="Hardware">Hardware</option>
+              <option data-en="Products">Produkte</option>
+              <option data-en="Test systems">Prüfstände</option>
+              <option data-en="Production and series">Produktion und Serie</option>
+              <option data-en="Support">Support</option>
+            </select>
+          </div>
+          <div class="feld">
+            <label for="f-text" data-en="Your enquiry">Ihr Anliegen</label>
+            <textarea id="f-text" name="nachricht" required></textarea>
+            <p class="fehler" data-en="Please describe your enquiry briefly.">Bitte beschreiben Sie kurz Ihr Anliegen.</p>
+          </div>
+          <div><button class="btn btn-tinte" type="submit" data-en="Send enquiry">Anfrage senden</button></div>
+        </form>
+      </div>
+
+      <div class="auf">
+        <div class="info-block">
+          <dl>
+            <dt data-en="Address">Adresse</dt><dd>Sonnenburggutstrasse 9<br>8200 Schaffhausen</dd>
+            <dt data-en="Telephone">Telefon</dt><dd><a href="tel:+41526202460">+41 52 620 24 60</a></dd>
+            <dt data-en="E-mail">E-Mail</dt><dd><a href="mailto:info@biatec.ch">info@biatec.ch</a></dd>
+          </dl>
+          <h4 style="margin-top:1.3rem" data-en="Opening hours">Öffnungszeiten</h4>
+          <p style="margin:.5rem 0 0"><span class="status" id="status"></span></p>
+          <table class="zeiten" id="zeiten">
+            <tbody>
+              <tr data-tag="1"><th data-en="Monday">Montag</th><td>08.00 bis 12.00, 13.30 bis 17.00</td></tr>
+              <tr data-tag="2"><th data-en="Tuesday">Dienstag</th><td>08.00 bis 12.00, 13.30 bis 17.00</td></tr>
+              <tr data-tag="3"><th data-en="Wednesday">Mittwoch</th><td>08.00 bis 12.00, 13.30 bis 17.00</td></tr>
+              <tr data-tag="4"><th data-en="Thursday">Donnerstag</th><td>08.00 bis 12.00, 13.30 bis 17.00</td></tr>
+              <tr data-tag="5"><th data-en="Friday">Freitag</th><td>08.00 bis 12.00, 13.30 bis 17.00</td></tr>
+              <tr data-tag="6"><th data-en="Saturday">Samstag</th><td data-en="closed">geschlossen</td></tr>
+              <tr data-tag="0"><th data-en="Sunday">Sonntag</th><td data-en="closed">geschlossen</td></tr>
+            </tbody>
+          </table>
+          <div class="karte-svg">
+            <svg viewBox="0 0 420 230" role="img" aria-label="Stilisierte Karte von Schaffhausen mit dem Standort an der Sonnenburggutstrasse">
+              <rect width="420" height="230" fill="#E8EDF6"/>
+              <path d="M0 148 C70 132 120 168 190 152 C260 136 320 166 420 146 L420 230 L0 230 Z" fill="#BFD4E8"/>
+              <path d="M0 148 C70 132 120 168 190 152 C260 136 320 166 420 146" fill="none" stroke="#8FB3D4" stroke-width="2"/>
+              <g stroke="#C9D3E4" stroke-width="7" stroke-linecap="round">
+                <path d="M40 0 L70 130"/><path d="M150 0 L168 128"/><path d="M270 6 L258 138"/>
+                <path d="M0 62 L420 46"/><path d="M0 106 L420 96"/>
+              </g>
+              <g stroke="#D8E0EE" stroke-width="3">
+                <path d="M100 10 L112 132"/><path d="M210 4 L214 140"/><path d="M340 12 L330 142"/>
+                <path d="M0 30 L420 20"/><path d="M0 84 L420 72"/>
+              </g>
+              <text x="16" y="196" font-family="Source Sans 3, sans-serif" font-size="15" fill="#4E6E90">Rhein</text>
+              <text x="300" y="34" font-family="Source Sans 3, sans-serif" font-size="13" fill="#8B93A8">Schaffhausen</text>
+              <g transform="translate(206,84)">
+                <circle r="17" fill="#00A6C8" opacity=".22"/>
+                <path d="M0-13 a10 10 0 0 1 10 10 c0 7-10 17-10 17 s-10-10-10-17 a10 10 0 0 1 10-10z" fill="#101A56"/>
+                <circle cy="-3" r="3.6" fill="#FFFFFF"/>
+              </g>
+              <text x="228" y="88" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="600" fill="#101A56">Biatec AG</text>
+            </svg>
+          </div>
+          <p style="font-size:.82rem;color:var(--grau-hell);margin:.8rem 0 0" data-en="Schematic map. In the live version this is the real map with the route link.">
+            Schematische Darstellung. In der veröffentlichten Fassung steht hier die echte Karte mit
+            Routenlink.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= NOTIZ VON ARVENNA ================= -->
+<section class="dunkel">
+  <div class="wrap auf">
+    <p class="eyebrow" data-en="Note from Arvenna to Biatec AG">Notiz von Arvenna an die Biatec AG</p>
+    <h2 data-en="This is the Business stage">Das ist die Ausbaustufe Business</h2>
+    <p class="lead" style="margin-top:1rem" data-en="Six real pages instead of one long one, German and English, a call back arrangement and structured data for local search. This is the stage we recommend for a company of your kind.">
+      Sechs echte Seiten statt einer langen, Deutsch und Englisch, eine Rückrufvereinbarung und
+      strukturierte Daten für die lokale Suche. Das ist die Stufe, die wir für einen Betrieb Ihrer Art
+      empfehlen.
+    </p>
+    <ul class="notiz-liste">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong data-en="Six pages, one path">Sechs Seiten, ein Weg</strong><span data-en="Your eleven menu points become six pages with a clear order. Nothing is lost, it is just findable.">Aus elf Menüpunkten werden sechs Seiten mit klarer Reihenfolge. Nichts geht verloren, es wird nur auffindbar.</span></span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong data-en="English included">Englisch inbegriffen</strong><span data-en="Your customers include international groups. Switching language at the top right takes one click, and the whole site follows.">Zu Ihren Kunden gehören internationale Konzerne. Der Sprachwechsel oben rechts ist ein Klick, und die ganze Seite folgt.</span></span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong data-en="Call back instead of a form into the void">Rückruf statt Formular ins Leere</strong><span data-en="Day and time window are picked before sending. You call at a moment when the other person can actually talk.">Tag und Zeitfenster werden vor dem Senden gewählt. Sie rufen an, wenn der andere auch sprechen kann.</span></span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong data-en="Findable in Schaffhausen">Auffindbar in Schaffhausen</strong><span data-en="Address, opening hours and fields of activity are embedded in machine readable form, which is what a search engine needs for the local result.">Adresse, Öffnungszeiten und Tätigkeitsfelder liegen maschinenlesbar in der Seite. Genau das braucht eine Suchmaschine für das lokale Ergebnis.</span></span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong data-en="Opening hours that are actually current">Öffnungszeiten, die stimmen</strong><span data-en="The page says by itself whether you are open right now. Nobody has to maintain that.">Die Seite sagt von selbst, ob Sie gerade offen haben. Das muss niemand pflegen.</span></span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span><strong data-en="You edit texts yourself">Texte ändern Sie selbst</strong><span data-en="From this stage on you change texts, prices and hours yourself, as often as you want, included in the monthly fee. Structure, design and new pages stay with us.">Ab dieser Stufe ändern Sie Texte, Preise und Zeiten selbst, so oft Sie wollen, im Monatsbeitrag enthalten. Struktur, Design und neue Seiten bleiben bei uns.</span></span>
+      </li>
+    </ul>
+    <p class="klein" style="margin-top:2rem" data-en="All photos, company names and technical statements on this site come from biatec.ch, August 2026, and belong to you. They are to be checked before publication. The signet is a redrawing, for print we need your original file. No certificates, key figures or dates are claimed that were not confirmed to us.">
+      Alle Fotos, Firmennamen und technischen Angaben auf dieser Seite stammen von biatec.ch, Stand
+      August 2026, und gehören Ihnen. Vor einer Veröffentlichung sind sie zu prüfen. Das Signet ist
+      eine Nachzeichnung, für den Druck brauchen wir Ihre Originaldatei. Es werden keine Zertifikate,
+      Kennzahlen oder Jahreszahlen behauptet, die uns nicht bestätigt wurden.
+    </p>
+    <div class="aktionen">
+      <a class="btn btn-signal" href="../premium/" data-en="View the Premium stage">Stufe Premium ansehen</a>
+      <a class="btn btn-hell" href="../starter/" data-en="Back to Starter">Zurück zu Starter</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <div class="fuss-oben">
+      <div>
+        <p class="fuss-marke">BIATEC AG</p>
+        <p style="margin:.4rem 0 0;font-size:.92rem">Sonnenburggutstrasse 9<br>8200 Schaffhausen<br>+41 52 620 24 60</p>
+      </div>
+      <div>
+        <h4 data-en="Pages">Seiten</h4>
+        <nav class="fuss-nav" aria-label="Fussnavigation">
+          <a href="#start" data-seite="start" data-en="Home">Start</a>
+          <a href="#unternehmen" data-seite="unternehmen" data-en="Company">Unternehmen</a>
+          <a href="#leistungen" data-seite="leistungen" data-en="Services">Leistungen</a>
+        </nav>
+      </div>
+      <div>
+        <h4 data-en="More">Mehr</h4>
+        <nav class="fuss-nav" aria-label="Weitere Seiten">
+          <a href="#produktion" data-seite="produktion" data-en="Production">Produktion</a>
+          <a href="#referenzen" data-seite="referenzen" data-en="References">Referenzen</a>
+          <a href="#kontakt" data-seite="kontakt" data-en="Contact">Kontakt</a>
+        </nav>
+      </div>
+    </div>
+    <div class="fuss-unten">
+      <p style="margin:0">Konzeptentwurf, nicht veröffentlicht. Erstellt von <a href="https://arvenna.ch">Arvenna</a>.</p>
+      <p style="margin:0" data-en="Business stage. Photos and information: Biatec AG.">Ausbaustufe Business. Fotos und Angaben: Biatec AG.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Biatec AG",
+  "url": "https://www.biatec.ch/",
+  "foundingDate": "1997-08",
+  "description": "Entwicklung und Fertigung von Software, Hardware, Produkten und Prüfständen in Schaffhausen.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sonnenburggutstrasse 9",
+    "postalCode": "8200",
+    "addressLocality": "Schaffhausen",
+    "addressCountry": "CH"
+  },
+  "telephone": "+41 52 620 24 60",
+  "email": "info@biatec.ch",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "12:00"
+  },{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "13:30",
+    "closes": "17:00"
+  }]
+}
+</script>
+
+<script>
+document.documentElement.classList.add("js");
+(function(){
+  "use strict";
+
+  /* ---------- Band ---------- */
+  var band = document.getElementById("arvBand");
+  var wurzel = document.documentElement;
+  function bandHoehe(){
+    wurzel.style.setProperty("--band", band && band.parentNode ? band.offsetHeight + "px" : "0px");
+  }
+  bandHoehe();
+  window.addEventListener("resize", bandHoehe);
+  window.addEventListener("load", bandHoehe);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(bandHoehe);
+  var bandZu = document.getElementById("bandZu");
+  if (bandZu) bandZu.addEventListener("click", function(){
+    band.parentNode.removeChild(band);
+    wurzel.style.setProperty("--band", "0px");
+  });
+
+  /* ---------- Sprache ---------- */
+  var TITEL = {
+    de: {
+      start: "Biatec AG, Elektronik aus Schaffhausen",
+      unternehmen: "Unternehmen, Biatec AG",
+      leistungen: "Leistungen, Biatec AG",
+      produktion: "Produktion, Biatec AG",
+      referenzen: "Referenzen, Biatec AG",
+      kontakt: "Kontakt, Biatec AG"
+    },
+    en: {
+      start: "Biatec AG, electronics from Schaffhausen",
+      unternehmen: "Company, Biatec AG",
+      leistungen: "Services, Biatec AG",
+      produktion: "Production, Biatec AG",
+      referenzen: "References, Biatec AG",
+      kontakt: "Contact, Biatec AG"
+    }
+  };
+  var sprache = "de";
+  var uebersetzbar = document.querySelectorAll("[data-en]");
+  Array.prototype.forEach.call(uebersetzbar, function(el){ el.dataset.de = el.innerHTML; });
+
+  function setzeSprache(neu){
+    sprache = neu;
+    Array.prototype.forEach.call(uebersetzbar, function(el){
+      el.innerHTML = neu === "en" ? el.dataset.en : el.dataset.de;
+    });
+    document.documentElement.lang = neu === "en" ? "en" : "de-CH";
+    document.getElementById("spracheDe").setAttribute("aria-pressed", neu === "de" ? "true" : "false");
+    document.getElementById("spracheEn").setAttribute("aria-pressed", neu === "en" ? "true" : "false");
+    zeichneTage();
+    zeigeStatus();
+    titelSetzen(aktuelleSeite);
+  }
+  document.getElementById("spracheDe").addEventListener("click", function(){ setzeSprache("de"); });
+  document.getElementById("spracheEn").addEventListener("click", function(){ setzeSprache("en"); });
+
+  /* ---------- Seitenwechsel ---------- */
+  var SEITEN = ["start","unternehmen","leistungen","produktion","referenzen","kontakt"];
+  var aktuelleSeite = "start";
+  function titelSetzen(name){
+    document.title = TITEL[sprache][name] + ", Konzeptentwurf Business von Arvenna";
+  }
+  function zeigeSeite(name, springen){
+    if (SEITEN.indexOf(name) === -1) name = "start";
+    aktuelleSeite = name;
+    SEITEN.forEach(function(s){
+      var el = document.getElementById("seite-" + s);
+      if (el) el.classList.toggle("jetzt", s === name);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("#nav a"), function(a){
+      a.classList.toggle("aktiv", a.dataset.seite === name);
+    });
+    titelSetzen(name);
+    neuBeobachten();
+    if (springen) window.scrollTo({ top: 0, behavior: "auto" });
+  }
+  document.addEventListener("click", function(e){
+    var link = e.target.closest("[data-seite]");
+    if (!link) return;
+    e.preventDefault();
+    var ziel = link.dataset.seite;
+    if (location.hash !== "#" + ziel) location.hash = ziel;
+    else zeigeSeite(ziel, true);
+    var nav = document.getElementById("nav");
+    nav.classList.remove("offen");
+    document.getElementById("burger").setAttribute("aria-expanded", "false");
+  });
+  window.addEventListener("hashchange", function(){
+    zeigeSeite(location.hash.replace("#",""), true);
+  });
+
+  /* ---------- Mobiles Menü ---------- */
+  var burger = document.getElementById("burger");
+  var nav = document.getElementById("nav");
+  burger.addEventListener("click", function(){
+    var offen = nav.classList.toggle("offen");
+    burger.setAttribute("aria-expanded", offen ? "true" : "false");
+  });
+
+  /* ---------- Ausklapper ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll(".klapp-frage"), function(frage){
+    frage.addEventListener("click", function(){
+      var punkt = frage.closest(".klapp-punkt");
+      var offen = punkt.classList.toggle("offen");
+      frage.setAttribute("aria-expanded", offen ? "true" : "false");
+    });
+  });
+
+  /* ---------- Referenzfilter ---------- */
+  var filterKnoepfe = document.querySelectorAll(".ref-filter button");
+  Array.prototype.forEach.call(filterKnoepfe, function(knopf){
+    knopf.addEventListener("click", function(){
+      Array.prototype.forEach.call(filterKnoepfe, function(k){ k.setAttribute("aria-pressed", "false"); });
+      knopf.setAttribute("aria-pressed", "true");
+      var region = knopf.dataset.region;
+      Array.prototype.forEach.call(document.querySelectorAll("#refRaster li"), function(li){
+        li.hidden = !(region === "alle" || li.dataset.region === region);
+      });
+    });
+  });
+
+  /* ---------- Rückruf: Tage und Slots ---------- */
+  var TAGE_DE = ["So","Mo","Di","Mi","Do","Fr","Sa"];
+  var TAGE_EN = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  var gewaehlterTag = null, gewaehlterSlot = null;
+  var tageBox = document.getElementById("tage");
+
+  function zeichneTage(){
+    if (!tageBox) return;
+    tageBox.innerHTML = "";
+    var namen = sprache === "en" ? TAGE_EN : TAGE_DE;
+    var datum = new Date();
+    var gefunden = 0;
+    while (gefunden < 5){
+      datum.setDate(datum.getDate() + 1);
+      var wt = datum.getDay();
+      if (wt === 0 || wt === 6) continue;
+      gefunden++;
+      var knopf = document.createElement("button");
+      knopf.type = "button";
+      knopf.setAttribute("aria-pressed", "false");
+      knopf.dataset.wert = datum.getDate() + "." + (datum.getMonth() + 1) + ".";
+      knopf.innerHTML = "<b>" + datum.getDate() + "." + (datum.getMonth() + 1) + ".</b><span>" + namen[wt] + "</span>";
+      tageBox.appendChild(knopf);
+    }
+    gewaehlterTag = null;
+    aktualisiereWahl();
+  }
+  if (tageBox){
+    tageBox.addEventListener("click", function(e){
+      var knopf = e.target.closest("button");
+      if (!knopf) return;
+      Array.prototype.forEach.call(tageBox.querySelectorAll("button"), function(k){ k.setAttribute("aria-pressed", "false"); });
+      knopf.setAttribute("aria-pressed", "true");
+      gewaehlterTag = knopf.dataset.wert;
+      aktualisiereWahl();
+    });
+  }
+  var slotBox = document.getElementById("slots");
+  if (slotBox){
+    slotBox.addEventListener("click", function(e){
+      var knopf = e.target.closest("button");
+      if (!knopf) return;
+      Array.prototype.forEach.call(slotBox.querySelectorAll("button"), function(k){ k.setAttribute("aria-pressed", "false"); });
+      knopf.setAttribute("aria-pressed", "true");
+      gewaehlterSlot = knopf.textContent.trim();
+      aktualisiereWahl();
+    });
+  }
+  function aktualisiereWahl(){
+    var text = document.getElementById("rueckWahl");
+    if (!text) return;
+    if (gewaehlterTag && gewaehlterSlot){
+      text.textContent = (sprache === "en" ? "Call back on " : "Rückruf am ") + gewaehlterTag +
+        (sprache === "en" ? ", " : ", ") + gewaehlterSlot + (sprache === "en" ? "." : " Uhr.");
+    } else if (gewaehlterTag || gewaehlterSlot){
+      text.textContent = sprache === "en" ? "Please choose both a day and a time window." : "Bitte wählen Sie Tag und Zeitfenster.";
+    } else {
+      text.textContent = sprache === "en"
+        ? "No slot chosen yet. The call back is optional, you can also just write."
+        : "Noch kein Fenster gewählt. Der Rückruf ist freiwillig, Sie können auch einfach schreiben.";
+    }
+  }
+  zeichneTage();
+
+  /* ---------- Öffnungsstatus ---------- */
+  function zeigeStatus(){
+    var status = document.getElementById("status");
+    if (!status) return;
+    var jetzt = new Date();
+    var tag = jetzt.getDay();
+    var minuten = jetzt.getHours() * 60 + jetzt.getMinutes();
+    var offen = tag >= 1 && tag <= 5 &&
+      ((minuten >= 480 && minuten < 720) || (minuten >= 810 && minuten < 1020));
+    status.className = "status " + (offen ? "auf" : "zu");
+    status.textContent = offen
+      ? (sprache === "en" ? "Open right now" : "Jetzt geöffnet")
+      : (sprache === "en" ? "Closed right now" : "Jetzt geschlossen");
+    Array.prototype.forEach.call(document.querySelectorAll("#zeiten tr"), function(tr){
+      tr.classList.toggle("heute", Number(tr.dataset.tag) === tag);
+    });
+  }
+  zeigeStatus();
+
+  /* ---------- Formular ---------- */
+  var formular = document.getElementById("formular");
+  var erfolg = document.getElementById("erfolg");
+  if (formular){
+    formular.addEventListener("submit", function(e){
+      e.preventDefault();
+      var sauber = true;
+      Array.prototype.forEach.call(formular.querySelectorAll("[required]"), function(feld){
+        var huelle = feld.closest(".feld");
+        var gut = feld.type === "email"
+          ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(feld.value.trim())
+          : feld.value.trim().length > 1;
+        huelle.classList.toggle("ungueltig", !gut);
+        if (!gut && sauber){ feld.focus(); sauber = false; }
+      });
+      if (!sauber) return;
+      var termin = document.getElementById("erfolgTermin");
+      if (gewaehlterTag && gewaehlterSlot){
+        termin.textContent = (sprache === "en" ? "We call you back on " : "Wir rufen Sie zurück am ") +
+          gewaehlterTag + ", " + gewaehlterSlot + (sprache === "en" ? "." : " Uhr.");
+      } else {
+        termin.textContent = sprache === "en" ? "We answer by e-mail." : "Wir antworten per E-Mail.";
+      }
+      formular.style.display = "none";
+      document.getElementById("rueckBlock").style.display = "none";
+      erfolg.classList.add("da");
+      erfolg.scrollIntoView({ block: "center", behavior: "smooth" });
+    });
+    formular.addEventListener("input", function(e){
+      var huelle = e.target.closest(".feld");
+      if (huelle) huelle.classList.remove("ungueltig");
+    });
+  }
+
+  /* ---------- Bilder und Einblenden ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll(".bh img"), function(bild){
+    if (bild.complete) bild.classList.add("da");
+    else bild.addEventListener("load", function(){ bild.classList.add("da"); });
+  });
+
+  var beobachter = null;
+  if ("IntersectionObserver" in window){
+    beobachter = new IntersectionObserver(function(eintraege){
+      eintraege.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add("sichtbar"); beobachter.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: .06 });
+  }
+  function neuBeobachten(){
+    if (!beobachter){
+      Array.prototype.forEach.call(document.querySelectorAll(".auf"), function(z){ z.classList.add("sichtbar"); });
+      return;
+    }
+    Array.prototype.forEach.call(document.querySelectorAll(".auf:not(.sichtbar)"), function(z){ beobachter.observe(z); });
+  }
+
+  /* ---------- Start ---------- */
+  zeigeSeite(location.hash.replace("#","") || "start", false);
+})();
+</script>
+</body>
+</html>

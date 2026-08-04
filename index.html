@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biatec AG, drei Ausbaustufen, Konzeptentwurf von Arvenna</title>
+<meta name="description" content="Drei Ausbaustufen eines Website-Entwurfs für die Biatec AG in Schaffhausen: Starter, Business und Premium. Unverbindlich, erstellt von der Webagentur Arvenna.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Biatec AG, drei Ausbaustufen, Konzeptentwurf von Arvenna">
+<meta property="og:locale" content="de_CH">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='11' fill='%23101A56'/%3E%3Cpolygon points='40,7 45,13 43,58 37,51' fill='%23FFFFFF'/%3E%3Cpolygon points='5,35 59,27 59,34 5,38' fill='%2300A6C8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Auswahlseite fuer die drei Ausbaustufen. Nicht Teil des Entwurfs
+   fuer den Kunden, sondern die Seite, die Pawel verschickt. */
+:root{
+  --tinte:#101A56; --tinte-tief:#070C2E; --signal:#00A6C8;
+  --papier:#F3F6FB; --weiss:#fff; --grau:#55607A; --grau-hell:#8992A9;
+  --linie:rgba(16,26,86,.13); --radius:12px;
+}
+*,*::before,*::after{box-sizing:border-box}
+body{
+  margin:0;background:var(--weiss);color:var(--tinte-tief);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.64;-webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;font-weight:600;line-height:1.15;margin:0;letter-spacing:-.022em;color:var(--tinte)}
+h1{font-size:clamp(2rem,4.6vw,3.1rem);font-weight:700;color:#fff}
+h2{font-size:clamp(1.45rem,2.8vw,2rem)}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:3px}
+.wrap{width:min(100% - 2.4rem,1120px);margin-inline:auto}
+section{padding:clamp(2.8rem,5.5vw,4.6rem) 0}
+.alt{background:var(--papier)}
+.eyebrow{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--signal);margin:0 0 .7rem}
+.lead{font-size:clamp(1rem,1.5vw,1.14rem);color:var(--grau);max-width:66ch}
+
+.kopf{background:linear-gradient(155deg,#04081F 0%,#101A56 66%,#1B2A78 100%);color:#fff;padding:clamp(2.6rem,6vw,4.4rem) 0}
+.kopf p{color:#B4BDDA;max-width:62ch;margin-top:1rem;font-size:clamp(1rem,1.5vw,1.15rem)}
+.marke{display:flex;align-items:center;gap:.7rem;margin-bottom:2rem}
+.marke span{font-family:Sora,sans-serif;font-weight:700;letter-spacing:.06em;font-size:1.02rem}
+
+.stufen{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:-3.4rem}
+.stufe{
+  background:var(--weiss);border:1px solid var(--linie);border-radius:var(--radius);
+  padding:1.5rem 1.5rem 1.7rem;display:flex;flex-direction:column;
+  box-shadow:0 2px 6px rgba(7,12,46,.07), 0 22px 50px rgba(7,12,46,.13);
+}
+.stufe.empfohlen{border-color:var(--signal);border-width:2px}
+.abzeichen{
+  display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  background:var(--signal);color:var(--tinte-tief);border-radius:99px;padding:.2rem .65rem;margin-bottom:.7rem;align-self:flex-start;
+}
+.stufe h3{margin-bottom:.2rem}
+.preis{font-family:Sora,sans-serif;font-size:1.7rem;font-weight:700;color:var(--tinte);line-height:1.2;margin:.5rem 0 .1rem}
+.preis small{font-size:.82rem;font-weight:500;color:var(--grau-hell)}
+.preis-mtl{font-size:.86rem;color:var(--grau);margin:0 0 1rem}
+.stufe ul{list-style:none;margin:.4rem 0 1.4rem;padding:0;font-size:.93rem;color:var(--grau)}
+.stufe li{display:flex;gap:.55rem;margin-bottom:.42rem}
+.stufe li svg{width:17px;height:17px;flex:none;margin-top:.24rem;color:var(--signal)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;text-decoration:none;
+  font-family:Sora,sans-serif;font-weight:600;font-size:.94rem;padding:.72rem 1.3rem;border-radius:8px;
+  border:1px solid transparent;margin-top:auto;
+}
+.btn-signal{background:var(--signal);color:var(--tinte-tief)}
+.btn-signal:hover{filter:brightness(1.07)}
+.btn-rand{border-color:var(--linie);color:var(--tinte);background:var(--weiss)}
+.btn-rand:hover{background:var(--papier)}
+
+table{width:100%;border-collapse:collapse;font-size:.93rem;margin-top:1.6rem}
+caption{text-align:left;font-size:.85rem;color:var(--grau-hell);padding-bottom:.7rem}
+th,td{text-align:left;padding:.62rem .7rem;border-bottom:1px solid var(--linie);vertical-align:top}
+thead th{font-family:Sora,sans-serif;font-size:.86rem;color:var(--tinte);border-bottom:2px solid var(--linie)}
+tbody th{font-weight:500;color:var(--grau);width:30%}
+td.ja{color:var(--tinte);font-weight:500}
+td.nein{color:var(--grau-hell)}
+
+.hinweis{background:var(--papier);border:1px solid var(--linie);border-left:3px solid var(--signal);border-radius:10px;padding:1.2rem 1.3rem;font-size:.93rem;color:var(--grau);margin-top:2rem}
+.hinweis strong{color:var(--tinte)}
+.fuss{border-top:1px solid var(--linie);padding:1.8rem 0;font-size:.85rem;color:var(--grau-hell)}
+.fuss a{color:var(--tinte)}
+
+@media (max-width:900px){
+  .stufen{grid-template-columns:1fr;margin-top:-2.4rem}
+  table{display:block;overflow-x:auto;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+
+<header class="kopf">
+  <div class="wrap">
+    <div class="marke">
+      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="9" fill="#fff" opacity=".1"/>
+        <polygon points="40,7 45,13 43,58 37,51" fill="#FFFFFF"/>
+        <polygon points="5,35 59,27 59,34 5,38" fill="#00A6C8"/>
+      </svg>
+      <span>Arvenna &middot; Konzeptentwurf</span>
+    </div>
+    <p class="eyebrow">Biatec AG, Schaffhausen</p>
+    <h1>Drei Ausbaustufen desselben Entwurfs</h1>
+    <p>
+      Wir haben Ihre heutige Website angeschaut und einen Entwurf gebaut, statt eine Offerte zu
+      schreiben. Damit Sie sehen, was der Unterschied zwischen den Paketen konkret bedeutet, steht
+      derselbe Betrieb hier dreimal: als Starter, als Business und als Premium. Unverbindlich, ohne
+      Auftrag, nicht veröffentlicht.
+    </p>
+  </div>
+</header>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="stufen">
+      <article class="stufe">
+        <h3>Starter</h3>
+        <p style="font-size:.92rem;color:var(--grau);margin:.3rem 0 0">Eine Seite, eine Sprache, das Nötige, sauber gemacht.</p>
+        <p class="preis">CHF 550 <small>einmalig</small></p>
+        <p class="preis-mtl">danach CHF 20 pro Monat</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Onepager mit sechs Abschnitten</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Deutsch</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kontaktformular, Karte, Öffnungszeiten</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Online in rund einer Woche</span></li>
+        </ul>
+        <a class="btn btn-rand" href="starter/">Starter ansehen</a>
+      </article>
+
+      <article class="stufe empfohlen">
+        <span class="abzeichen">Unsere Empfehlung</span>
+        <h3>Business</h3>
+        <p style="font-size:.92rem;color:var(--grau);margin:.3rem 0 0">Sechs echte Seiten, zwei Sprachen, Rückrufvereinbarung.</p>
+        <p class="preis">CHF 1'200 <small>einmalig</small></p>
+        <p class="preis-mtl">danach CHF 50 pro Monat</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Start, Unternehmen, Leistungen, Produktion, Referenzen, Kontakt</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Deutsch und Englisch</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Lokales SEO mit strukturierten Daten</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Texte und Zeiten ändern Sie selbst</span></li>
+        </ul>
+        <a class="btn btn-signal" href="business/">Business ansehen</a>
+      </article>
+
+      <article class="stufe">
+        <h3>Premium</h3>
+        <p style="font-size:.92rem;color:var(--grau);margin:.3rem 0 0">Elf Seiten, drei Sprachen, Anfrage-Assistent mit Abfragelogik.</p>
+        <p class="preis">CHF 3'500 <small>einmalig</small></p>
+        <p class="preis-mtl">danach CHF 90 pro Monat</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Eigene Seite für jeden Bereich</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Deutsch, Englisch, Französisch</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Helle und dunkle Darstellung</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Unbegrenzte Inhaltsänderungen</span></li>
+        </ul>
+        <a class="btn btn-rand" href="premium/">Premium ansehen</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#00768F">Der Unterschied</p>
+    <h2>Was in welcher Stufe drin ist</h2>
+    <p class="lead">Alle drei Entwürfe zeigen denselben Betrieb, dieselben Fotos und dieselben Angaben. Was sich unterscheidet, ist der Umfang und was die Seite für Sie tut.</p>
+    <table>
+      <caption>Alle Preise exklusive MwSt. 12 Monate Mindestlaufzeit, danach monatlich kündbar.</caption>
+      <thead>
+        <tr><th scope="col">Merkmal</th><th scope="col">Starter</th><th scope="col">Business</th><th scope="col">Premium</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Seiten</th><td class="nein">1 (Onepager)</td><td class="ja">6</td><td class="ja">11</td></tr>
+        <tr><th scope="row">Sprachen</th><td class="nein">Deutsch</td><td class="ja">Deutsch, Englisch</td><td class="ja">Deutsch, Englisch, Französisch</td></tr>
+        <tr><th scope="row">Kontakt</th><td class="nein">Formular</td><td class="ja">Formular mit Rückrufvereinbarung</td><td class="ja">Anfrage-Assistent mit Abfragelogik</td></tr>
+        <tr><th scope="row">Öffnungsstatus live</th><td class="nein">nein</td><td class="ja">ja</td><td class="ja">ja</td></tr>
+        <tr><th scope="row">Strukturierte Daten für die lokale Suche</th><td class="nein">Basis</td><td class="ja">vollständig</td><td class="ja">vollständig</td></tr>
+        <tr><th scope="row">Referenzen filterbar</th><td class="nein">Liste</td><td class="ja">nach Region filterbar</td><td class="ja">nach Region filterbar</td></tr>
+        <tr><th scope="row">Helle und dunkle Darstellung</th><td class="nein">nein</td><td class="nein">nein</td><td class="ja">ja</td></tr>
+        <tr><th scope="row">Bewegte Signalgrafik im Kopfbereich</th><td class="nein">nein</td><td class="nein">nein</td><td class="ja">ja</td></tr>
+        <tr><th scope="row">Inhalte selbst ändern</th><td class="nein">2 Änderungen pro Jahr durch uns</td><td class="ja">selbst, so oft Sie wollen</td><td class="ja">selbst, unbegrenzt im Rahmen fairer Nutzung</td></tr>
+        <tr><th scope="row">Online in</th><td>rund 1 Woche</td><td>rund 2 Wochen</td><td>rund 3 Wochen</td></tr>
+      </tbody>
+    </table>
+
+    <div class="hinweis">
+      <p style="margin:0 0 .6rem"><strong>Was in allen drei Entwürfen gleich ist.</strong> Fotos, Firmennamen und technische Angaben stammen von biatec.ch, Stand August 2026, und gehören der Biatec AG. Vor einer Veröffentlichung sind sie zu prüfen. Das Signet ist eine Nachzeichnung, für den Druck wird die Originaldatei gebraucht.</p>
+      <p style="margin:0"><strong>Was wir nicht behaupten.</strong> Es stehen keine Zertifikate, Kennzahlen, Bewertungen oder Jahreszahlen auf diesen Seiten, die uns nicht bestätigt wurden. Kein Formular versendet etwas, nichts wird gespeichert.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="fuss">
+  <div class="wrap">
+    <p style="margin:0">Unverbindlicher Konzeptentwurf der Webagentur <a href="https://arvenna.ch">Arvenna</a>. Kein Auftrag, keine Veröffentlichung. Fragen an <a href="mailto:info@arvenna.ch">info@arvenna.ch</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
